@@ -1,7 +1,7 @@
 # 404 Games
 
-Ten single-file canvas mini games for your 404 page, inspired by famous error
-pages and arcade classics. Vanilla JS, zero dependencies, no build step,
+Thirteen single-file canvas mini games for your 404 page: ten inspired by famous
+error pages and arcade classics, plus three original ruler games. Vanilla JS, zero dependencies, no build step,
 7–14 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
@@ -31,7 +31,7 @@ code, no copied assets or trademarks.
 
 ## Quick start
 
-### Option A: the arcade (menu of all ten, recommended)
+### Option A: the arcade (menu of all thirteen, recommended)
 
 Copy the `games/` directory to your site, then:
 

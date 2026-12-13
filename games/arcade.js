@@ -1,5 +1,5 @@
 /*! 404 Games — arcade | MIT | https://github.com/kenimo49/404-games
- * The picker. Renders a menu of all ten games and lazy-loads the chosen one
+ * The picker. Renders a menu of all thirteen games and lazy-loads the chosen one
  * from the same directory this script was served from.
  *
  * Usage:
