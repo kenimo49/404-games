@@ -33,7 +33,8 @@
     { id: 'maze', icon: '👻', label: 'MAZE' },
     { id: 'asteroids', icon: '☄️', label: 'ASTEROIDS' },
     { id: 'whack', icon: '🔨', label: 'WHACK' },
-    { id: '2048', icon: '🔢', label: '2048' }
+    { id: '2048', icon: '🔢', label: '2048' },
+    { id: 'ruler', icon: '📏', label: 'RULER' }
   ];
 
   var script = document.currentScript;

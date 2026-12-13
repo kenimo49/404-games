@@ -14,7 +14,7 @@ const require = createRequire(import.meta.url);
 const puppeteer = require('puppeteer');
 
 const DEMO = 'file://' + path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'demo', 'index.html');
-const GAMES = ['runner', 'invaders', 'breakout', 'snake', 'pong', 'flappy', 'maze', 'asteroids', 'whack', '2048'];
+const GAMES = ['runner', 'invaders', 'breakout', 'snake', 'pong', 'flappy', 'maze', 'asteroids', 'whack', '2048', 'ruler'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const failures = [];

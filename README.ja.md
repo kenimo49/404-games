@@ -18,6 +18,7 @@
 | ☄️ ASTEROIDS | Asteroids（Atari、1979）。漂う4と0を撃ち砕く | `games/asteroids.js` |
 | 🔨 WHACK | モグラ叩きHTTP版。404を叩き、200 OKは見逃す | `games/whack.js` |
 | 🔢 2048 | [2048（Gabriele Cirulli作）](https://github.com/gabrielecirulli/2048)。スライドしてマージ | `games/2048.js` |
+| 📏 RULER | 理科の反応時間の実験。落ちる定規をつかむと、つかんだ目盛りがミリ秒に変わる（d = ½gt²） | `games/ruler.js` |
 
 実装はすべてオリジナルのオマージュです。図形とコード描画のピクセルアートのみで、アセットや商標のコピーは含みません。
 
@@ -93,6 +94,7 @@ instance.destroy();
 | ASTEROIDS | `←` `→` 回転、`↑` 推進、`Space` 発射 | ドラッグで操縦、タップで発射 |
 | WHACK | `1`〜`9` で9つの穴を叩く | 404をクリック / タップ |
 | 2048 | 矢印 / WASD | スワイプ |
+| RULER | `Space` / `↓` でつかむ | タップでつかむ |
 
 ## 挙動の補足
 
