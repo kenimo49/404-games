@@ -35,7 +35,8 @@
     { id: 'whack', icon: '🔨', label: 'WHACK' },
     { id: '2048', icon: '🔢', label: '2048' },
     { id: 'ruler', icon: '📏', label: 'RULER' },
-    { id: 'needle', icon: '🎯', label: 'NEEDLE' }
+    { id: 'needle', icon: '🎯', label: 'NEEDLE' },
+    { id: 'eyeball', icon: '👁️', label: 'EYEBALL' }
   ];
 
   var script = document.currentScript;

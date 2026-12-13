@@ -24,6 +24,7 @@ play instead of bouncing.
 | 🔢 2048 | [2048 by Gabriele Cirulli](https://github.com/gabrielecirulli/2048). Slide and merge | `games/2048.js` |
 | 📏 RULER | The school reaction-time experiment. Catch the falling ruler; the mark you caught it at becomes milliseconds (d = ½gt²) | `games/ruler.js` |
 | 🎯 NEEDLE | Stop the sweeping needle at 404 on a 300-500 scale. Five rounds, faster each time | `games/needle.js` |
+| 👁️ EYEBALL | A ruler with only its end labels: tap where the number sits, then the ticks show how far off you were. The last round asks for 404 | `games/eyeball.js` |
 
 All implementations are original homages: generic shapes, pixel-art drawn in
 code, no copied assets or trademarks.
@@ -114,6 +115,7 @@ focus, so the game never hijacks the page.
 | 2048 | arrows / WASD | swipe |
 | RULER | `Space` / `↓` to catch | tap to catch |
 | NEEDLE | `Space` to stop | tap to stop |
+| EYEBALL | `←` `→` aim (`Shift` for big steps), `Space` answer | tap where it sits |
 
 ## Behavior notes
 
