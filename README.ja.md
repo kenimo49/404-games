@@ -19,6 +19,7 @@
 | 🔨 WHACK | モグラ叩きHTTP版。404を叩き、200 OKは見逃す | `games/whack.js` |
 | 🔢 2048 | [2048（Gabriele Cirulli作）](https://github.com/gabrielecirulli/2048)。スライドしてマージ | `games/2048.js` |
 | 📏 RULER | 理科の反応時間の実験。落ちる定規をつかむと、つかんだ目盛りがミリ秒に変わる（d = ½gt²） | `games/ruler.js` |
+| 🎯 NEEDLE | 300〜500の目盛りを往復する針を404で止める。5ラウンド、回を追うごとに速くなる | `games/needle.js` |
 
 実装はすべてオリジナルのオマージュです。図形とコード描画のピクセルアートのみで、アセットや商標のコピーは含みません。
 
@@ -95,6 +96,7 @@ instance.destroy();
 | WHACK | `1`〜`9` で9つの穴を叩く | 404をクリック / タップ |
 | 2048 | 矢印 / WASD | スワイプ |
 | RULER | `Space` / `↓` でつかむ | タップでつかむ |
+| NEEDLE | `Space` で止める | タップで止める |
 
 ## 挙動の補足
 
