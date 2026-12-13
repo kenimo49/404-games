@@ -337,7 +337,11 @@
         e.preventDefault();
         if (e.repeat) return;
         if (st === 'idle') start();
-        else if (st === 'ask') { if (cursor !== null) answer(cursor); }
+        else if (st === 'ask') {
+          // first press shows the cursor mid-ruler; the next one answers
+          if (cursor === null) cursor = x0 + len / 2;
+          else answer(cursor);
+        }
         else next();
       }
     }
