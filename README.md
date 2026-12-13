@@ -1,7 +1,7 @@
 # 404 Games
 
-Ten single-file canvas mini games for your 404 page, inspired by famous error
-pages and arcade classics. Vanilla JS, zero dependencies, no build step,
+Thirteen single-file canvas mini games for your 404 page: ten inspired by famous
+error pages and arcade classics, plus three original ruler games. Vanilla JS, zero dependencies, no build step,
 7–14 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
@@ -22,13 +22,16 @@ play instead of bouncing.
 | ☄️ ASTEROIDS | Asteroids (Atari, 1979). Blast the drifting 4s and 0s | `games/asteroids.js` |
 | 🔨 WHACK | Whack-a-mole, HTTP edition. Smash the 404s, spare the 200 OK | `games/whack.js` |
 | 🔢 2048 | [2048 by Gabriele Cirulli](https://github.com/gabrielecirulli/2048). Slide and merge | `games/2048.js` |
+| 📏 RULER | The school reaction-time experiment. Catch the falling ruler; the mark you caught it at becomes milliseconds (d = ½gt²) | `games/ruler.js` |
+| 🎯 NEEDLE | Stop the sweeping needle at 404 on a 300-500 scale. Five rounds, faster each time | `games/needle.js` |
+| 👁️ EYEBALL | A ruler with only its end labels: tap where the number sits, then the ticks show how far off you were. The last round asks for 404 | `games/eyeball.js` |
 
 All implementations are original homages: generic shapes, pixel-art drawn in
 code, no copied assets or trademarks.
 
 ## Quick start
 
-### Option A: the arcade (menu of all ten, recommended)
+### Option A: the arcade (menu of all thirteen, recommended)
 
 Copy the `games/` directory to your site, then:
 
@@ -110,6 +113,9 @@ focus, so the game never hijacks the page.
 | ASTEROIDS | `←` `→` rotate, `↑` thrust, `Space` fire | drag to steer, tap to fire |
 | WHACK | `1`-`9` hit the nine holes | click / tap the 404s |
 | 2048 | arrows / WASD | swipe |
+| RULER | `Space` / `↓` to catch | tap to catch |
+| NEEDLE | `Space` to stop | tap to stop |
+| EYEBALL | `←` `→` aim (`Shift` for big steps), `Space` answer | tap where it sits |
 
 ## Behavior notes
 
