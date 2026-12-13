@@ -313,8 +313,11 @@
 
     function loop(t) {
       if (destroyed) return;
-      var dt = Math.min(0.05, (t - last) / 1000 || 0);
+      var gap = last ? t - last : 0;
+      var dt = Math.min(0.05, gap / 1000);
       last = t;
+      // frames stopped (background tab): a drop that ran unseen is not a miss, re-arm it
+      if (gap > 250 && (st === 'wait' || st === 'fall')) arm();
       themeT += dt;
       if (themeT > 1) { themeT = 0; th = readTheme(root); }
       update();
