@@ -43,6 +43,17 @@ The six paper games carry their words in Japanese and English. They follow `data
 All implementations are original homages: generic shapes, pixel-art drawn in
 code, no copied assets or trademarks.
 
+## Used on
+
+| Site | What runs on its 404 | |
+|------|----------------------|---|
+| [kenimoto.dev](https://kenimoto.dev/notexist) | Arcade (all nineteen) | by the author |
+| [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | by the author |
+
+Put 404 Games on your site? Open a PR adding a row to this table, or open an issue.
+
+> Not every site that is sent in gets listed; whether to list it is decided after looking at the site.
+
 ## Quick start
 
 ### Option A: the arcade (menu of all nineteen, recommended)
