@@ -1,8 +1,8 @@
 # 404 Games
 
-Thirteen single-file canvas mini games for your 404 page: ten inspired by famous
-error pages and arcade classics, plus three original ruler games. Vanilla JS, zero dependencies, no build step,
-7–14 KB per game. Drop one `<script>` tag into your 404 page and let visitors
+Nineteen single-file canvas mini games for your 404 page: ten inspired by famous
+error pages and arcade classics, three original ruler games, and six original paper-and-ink games (three of them about AI-sounding writing). Vanilla JS, zero dependencies, no build step,
+7–22 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
 [日本語版 README](README.ja.md) · Live demo: visit any broken URL on
@@ -25,13 +25,21 @@ play instead of bouncing.
 | 📏 RULER | The school reaction-time experiment. Catch the falling ruler; the mark you caught it at becomes milliseconds (d = ½gt²) | `games/ruler.js` |
 | 🎯 NEEDLE | Stop the sweeping needle at 404 on a 300-500 scale. Five rounds, faster each time | `games/needle.js` |
 | 👁️ EYEBALL | A ruler with only its end labels: tap where the number sits, then the ticks show how far off you were. The last round asks for 404 | `games/eyeball.js` |
+| 🖍️ MARK | Mark the AI-sounding words in a short memo before the 30-second ruler runs out. Plain words cost points | `games/mark.js` |
+| ✒️ STRIKE | Words fall down a ruled page; strike out only the AI-sounding ones. Three missed ones and the page smells | `games/strike.js` |
+| ✂️ TRIM | A wordy business sentence: put the pen down and lift it so the strike-through covers exactly the padding. Five rounds | `games/trim.js` |
+| 💮 STAMP | Documents slide past on a conveyor. Stamp the seal box dead center, and keep the rocking hanko straight | `games/stamp.js` |
+| ✈️ PLANE | Throw a paper plane to land on 404. AI-sounding word bubbles bend the flight the way the word does, and each landing gets an over-the-top review | `games/plane.js` |
+| 🗂️ STACK | Drop sliding sheets onto a growing pile; the overhang tears off. Something is waiting at sheet 404 | `games/stack.js` |
+
+The six paper games carry their words in Japanese and English. They follow `data-lang` on the container, or the page's `<html lang>` (`ja*` → Japanese, anything else → English).
 
 All implementations are original homages: generic shapes, pixel-art drawn in
 code, no copied assets or trademarks.
 
 ## Quick start
 
-### Option A: the arcade (menu of all thirteen, recommended)
+### Option A: the arcade (menu of all nineteen, recommended)
 
 Copy the `games/` directory to your site, then:
 
