@@ -45,14 +45,14 @@ code, no copied assets or trademarks.
 
 ## Used on
 
-| Site | What runs on its 404 | |
-|------|----------------------|---|
-| [kenimoto.dev](https://kenimoto.dev/notexist) | Arcade (all nineteen) | by the author |
-| [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | by the author |
+| | Site | What runs on its 404 | |
+|---|------|----------------------|---|
+| <a href="https://kenimoto.dev/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/notexist) | Arcade (all nineteen) | by the author |
+| <a href="https://kusamitori.com/no-such-page/"><img src="docs/used-on/kusamitori.jpg" width="240" alt="kusamitori.com"></a> | [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | by the author |
 
 Put 404 Games on your site? Open a PR adding a row to this table, or open an issue.
 
-> Not every site that is sent in gets listed; whether to list it is decided after looking at the site.
+> We may not be able to list every site that is sent in. Thanks for understanding.
 
 ## Quick start
 
