@@ -2,7 +2,7 @@
 
 Nineteen single-file canvas mini games for your 404 page: ten inspired by famous
 error pages and arcade classics, three original ruler games, and six original paper-and-ink games (three of them about AI-sounding writing). Vanilla JS, zero dependencies, no build step,
-7–22 KB per game. Drop one `<script>` tag into your 404 page and let visitors
+7–32 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
 [日本語版 README](README.ja.md) · Live demo: visit any broken URL on
