@@ -2,13 +2,19 @@
 
 Nineteen single-file canvas mini games for your 404 page: ten inspired by famous
 error pages and arcade classics, three original ruler games, and six original paper-and-ink games (three of them about AI-sounding writing). Vanilla JS, zero dependencies, no build step,
-7–32 KB per game. Drop one `<script>` tag into your 404 page and let visitors
+10–32 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
-[日本語版 README](README.ja.md) · Live demo: visit any broken URL on
-[kenimoto.dev](https://kenimoto.dev/404), e.g. [kenimoto.dev/notexist](https://kenimoto.dev/notexist)
+[日本語版 README](README.ja.md) · **Play all nineteen and read the docs: [kenimoto.dev/products/404-games](https://kenimoto.dev/products/404-games/)**
+
+![The same 404 Games on two live 404 pages: kenimoto.dev (dark navy, the arcade) and kusamitori.com (off-white and green, the paper plane)](docs/in-use.png)
+
+In use on two sites, each in its own colors: [kenimoto.dev/notexist](https://kenimoto.dev/notexist)
+(the arcade) and [kusamitori.com/no-such-page/](https://kusamitori.com/no-such-page/) (just the paper plane).
 
 ## The games
+
+![All nineteen games, mid-play](docs/games.png)
 
 | Game | Inspired by | File |
 |------|-------------|------|

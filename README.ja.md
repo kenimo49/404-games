@@ -1,10 +1,16 @@
 # 404 Games（404ゲームズ）
 
-404ページに置ける単一ファイルのcanvasミニゲーム19本。有名エラーページとアーケードクラシックへのオマージュ10本、定規を使ったオリジナル3本、紙とペンのオリジナル6本（うち3本はAIっぽい文章が題材）です。Vanilla JS・依存ゼロ・ビルド不要、1ゲーム7〜32KB。404ページに`<script>`タグを1つ置くだけで、離脱するはずだった訪問者が遊んでいきます。
+404ページに置ける単一ファイルのcanvasミニゲーム19本。有名エラーページとアーケードクラシックへのオマージュ10本、定規を使ったオリジナル3本、紙とペンのオリジナル6本（うち3本はAIっぽい文章が題材）です。Vanilla JS・依存ゼロ・ビルド不要、1ゲーム10〜32KB。404ページに`<script>`タグを1つ置くだけで、離脱するはずだった訪問者が遊んでいきます。
 
-[English README](README.md) · ライブデモ: [kenimoto.dev](https://kenimoto.dev) の存在しないURL（例: [kenimoto.dev/notexist](https://kenimoto.dev/notexist)）
+[English README](README.md) · **19本を遊べる紹介ページ: [kenimoto.dev/ja/products/404-games](https://kenimoto.dev/ja/products/404-games/)**
+
+![同じ404 Gamesを2つのサイトの404に置いたところ。kenimoto.dev（紺、アーケード）と臭み取り（生成りと緑、紙飛行機）](docs/in-use.png)
+
+導入例: [kenimoto.dev/ja/notexist](https://kenimoto.dev/ja/notexist)（アーケード）と [kusamitori.com/no-such-page/](https://kusamitori.com/no-such-page/)（紙飛行機1本だけ）。どちらもサイトの色に合わせて表示されます。
 
 ## 収録ゲーム
+
+![19本を遊んでいる途中の画面](docs/games.png)
 
 | ゲーム | オマージュ元 | ファイル |
 |--------|-------------|---------|
