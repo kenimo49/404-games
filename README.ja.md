@@ -1,8 +1,8 @@
 # 404 Games（404ゲームズ）
 
-404ページに置ける単一ファイルのcanvasミニゲーム19本。有名エラーページとアーケードクラシックへのオマージュ10本、定規を使ったオリジナル3本、紙とペンのオリジナル6本（うち3本はAIっぽい文章が題材）です。Vanilla JS・依存ゼロ・ビルド不要、1ゲーム10〜32KB。404ページに`<script>`タグを1つ置くだけで、離脱するはずだった訪問者が遊んでいきます。
+404ページに置ける単一ファイルのcanvasミニゲーム20本。有名エラーページとアーケードクラシックへのオマージュ10本、定規を使ったオリジナル3本、紙とペンのオリジナル6本（うち3本はAIっぽい文章が題材）、PCを組み立てるゲーム1本です。Vanilla JS・依存ゼロ・ビルド不要、1ゲーム10〜32KB。404ページに`<script>`タグを1つ置くだけで、離脱するはずだった訪問者が遊んでいきます。
 
-[English README](README.md) · **19本を遊べる紹介ページ: [kenimoto.dev/ja/products/404-games](https://kenimoto.dev/ja/products/404-games/)**
+[English README](README.md) · **20本を遊べる紹介ページ: [kenimoto.dev/ja/products/404-games](https://kenimoto.dev/ja/products/404-games/)**
 
 ![同じ404 Gamesを2つのサイトの404に置いたところ。kenimoto.dev（紺、アーケード）と臭み取り（生成りと緑、紙飛行機）](docs/in-use.png)
 
@@ -10,7 +10,7 @@
 
 ## 収録ゲーム
 
-![19本を遊んでいる途中の画面](docs/games.png)
+![20本を遊んでいる途中の画面](docs/games.png)
 
 | ゲーム | オマージュ元 | ファイル |
 |--------|-------------|---------|
@@ -33,8 +33,9 @@
 | 💮 STAMP | コンベアで流れてくる書類の捺印欄に、揺れるはんこをまっすぐ押す | `games/stamp.js` |
 | ✈️ PLANE | 紙飛行機を404に着地させる。AIっぽい語の吹き出しに当たると語の意味どおりに飛び方が変わり、着地のたびに大げさな講評が付く | `games/plane.js` |
 | 🗂️ STACK | 左右に動く書類を山に落として積む。はみ出しは破れて落ちる。404枚目に何かがある | `games/stack.js` |
+| 🖥️ BUILD | コンベアでPCを組み立てる。CPU・メモリ・グラボ・SSD・ファン・電源はケースへ入れ、ステーキやにんじんははじく。2台目からはSSDそっくりの板チョコやメモリそっくりのガムが混ざる | `games/build.js` |
 
-紙の6本は日本語と英語の語を持っています。コンテナの `data-lang`、なければページの `<html lang>` を見て、`ja` で始まれば日本語、それ以外は英語で出します。
+紙の6本とBUILDは日本語と英語の語を持っています。コンテナの `data-lang`、なければページの `<html lang>` を見て、`ja` で始まれば日本語、それ以外は英語で出します。
 
 実装はすべてオリジナルのオマージュです。図形とコード描画のピクセルアートのみで、アセットや商標のコピーは含みません。
 
@@ -42,7 +43,7 @@
 
 | | サイト | 404 に置いているもの | |
 |---|--------|----------------------|---|
-| <a href="https://kenimoto.dev/ja/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/ja/notexist) | アーケード（19本） | 作者のサイト |
+| <a href="https://kenimoto.dev/ja/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/ja/notexist) | アーケード（20本） | 作者のサイト |
 | <a href="https://kusamitori.com/no-such-page/"><img src="docs/used-on/kusamitori.jpg" width="240" alt="kusamitori.com"></a> | [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | 作者のサイト |
 
 自分のサイトに置いたら、この表に1行足すPRか、issueで教えてください。
@@ -51,7 +52,7 @@
 
 ## クイックスタート
 
-### 方法A: アーケード（19本のメニュー、推奨）
+### 方法A: アーケード（20本のメニュー、推奨）
 
 `games/` ディレクトリをサイトにコピーして:
 

@@ -1,11 +1,11 @@
 # 404 Games
 
-Nineteen single-file canvas mini games for your 404 page: ten inspired by famous
-error pages and arcade classics, three original ruler games, and six original paper-and-ink games (three of them about AI-sounding writing). Vanilla JS, zero dependencies, no build step,
+Twenty single-file canvas mini games for your 404 page: ten inspired by famous
+error pages and arcade classics, three original ruler games, six original paper-and-ink games (three of them about AI-sounding writing), and one PC-building game. Vanilla JS, zero dependencies, no build step,
 10–32 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
-[日本語版 README](README.ja.md) · **Play all nineteen and read the docs: [kenimoto.dev/products/404-games](https://kenimoto.dev/products/404-games/)**
+[日本語版 README](README.ja.md) · **Play all twenty and read the docs: [kenimoto.dev/products/404-games](https://kenimoto.dev/products/404-games/)**
 
 ![The same 404 Games on two live 404 pages: kenimoto.dev (dark navy, the arcade) and kusamitori.com (off-white and green, the paper plane)](docs/in-use.png)
 
@@ -14,7 +14,7 @@ In use on two sites, each in its own colors: [kenimoto.dev/notexist](https://ken
 
 ## The games
 
-![All nineteen games, mid-play](docs/games.png)
+![All twenty games, mid-play](docs/games.png)
 
 | Game | Inspired by | File |
 |------|-------------|------|
@@ -37,8 +37,9 @@ In use on two sites, each in its own colors: [kenimoto.dev/notexist](https://ken
 | 💮 STAMP | Documents slide past on a conveyor. Stamp the seal box dead center, and keep the rocking hanko straight | `games/stamp.js` |
 | ✈️ PLANE | Throw a paper plane to land on 404. AI-sounding word bubbles bend the flight the way the word does, and each landing gets an over-the-top review | `games/plane.js` |
 | 🗂️ STACK | Drop sliding sheets onto a growing pile; the overhang tears off. Something is waiting at sheet 404 | `games/stack.js` |
+| 🖥️ BUILD | Build a PC off a conveyor: let the CPU, memory, GPU, SSD, fan and PSU into the case, flick the steak and carrots away. From the second PC on, the chocolate bar that looks like an SSD and the gum that looks like memory join in | `games/build.js` |
 
-The six paper games carry their words in Japanese and English. They follow `data-lang` on the container, or the page's `<html lang>` (`ja*` → Japanese, anything else → English).
+The six paper games and BUILD carry their words in Japanese and English. They follow `data-lang` on the container, or the page's `<html lang>` (`ja*` → Japanese, anything else → English).
 
 All implementations are original homages: generic shapes, pixel-art drawn in
 code, no copied assets or trademarks.
@@ -47,7 +48,7 @@ code, no copied assets or trademarks.
 
 | | Site | What runs on its 404 | |
 |---|------|----------------------|---|
-| <a href="https://kenimoto.dev/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/notexist) | Arcade (all nineteen) | by the author |
+| <a href="https://kenimoto.dev/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/notexist) | Arcade (all twenty) | by the author |
 | <a href="https://kusamitori.com/no-such-page/"><img src="docs/used-on/kusamitori.jpg" width="240" alt="kusamitori.com"></a> | [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | by the author |
 
 Put 404 Games on your site? Open a PR adding a row to this table, or open an issue.
@@ -56,7 +57,7 @@ Put 404 Games on your site? Open a PR adding a row to this table, or open an iss
 
 ## Quick start
 
-### Option A: the arcade (menu of all nineteen, recommended)
+### Option A: the arcade (menu of all twenty, recommended)
 
 Copy the `games/` directory to your site, then:
 
