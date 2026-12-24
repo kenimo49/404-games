@@ -5,7 +5,7 @@ error pages and arcade classics, three original ruler games, six original paper-
 10–32 KB per game. Drop one `<script>` tag into your 404 page and let visitors
 play instead of bouncing.
 
-[日本語版 README](README.ja.md) · **Play all twenty and read the docs: [kenimoto.dev/products/404-games](https://kenimoto.dev/products/404-games/)**
+[日本語版 README](README.ja.md) · **Play all twenty and read the docs: [kenimoto.dev/products/404-games](https://kenimoto.dev/products/404-games/?utm_source=github&utm_medium=readme&utm_campaign=404-games)**
 
 ![The same 404 Games on two live 404 pages: kenimoto.dev (dark navy, the arcade) and kusamitori.com (off-white and green, the paper plane)](docs/in-use.png)
 
