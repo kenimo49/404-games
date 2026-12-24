@@ -50,6 +50,7 @@ code, no copied assets or trademarks.
 |---|------|----------------------|---|
 | <a href="https://kenimoto.dev/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/notexist) | Arcade (all twenty) | by the author |
 | <a href="https://kusamitori.com/no-such-page/"><img src="docs/used-on/kusamitori.jpg" width="240" alt="kusamitori.com"></a> | [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | by the author |
+| <a href="https://mypcrig.com/no-such-page/"><img src="docs/used-on/mypcrig.jpg" width="240" alt="mypcrig.com"></a> | [mypcrig.com](https://mypcrig.com/no-such-page/) | BUILD | by the author |
 
 Put 404 Games on your site? Open a PR adding a row to this table, or open an issue.
 

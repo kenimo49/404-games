@@ -45,6 +45,7 @@
 |---|--------|----------------------|---|
 | <a href="https://kenimoto.dev/ja/notexist"><img src="docs/used-on/kenimoto-dev.jpg" width="240" alt="kenimoto.dev"></a> | [kenimoto.dev](https://kenimoto.dev/ja/notexist) | アーケード（20本） | 作者のサイト |
 | <a href="https://kusamitori.com/no-such-page/"><img src="docs/used-on/kusamitori.jpg" width="240" alt="kusamitori.com"></a> | [kusamitori.com](https://kusamitori.com/no-such-page/) | PLANE | 作者のサイト |
+| <a href="https://mypcrig.com/no-such-page/"><img src="docs/used-on/mypcrig.jpg" width="240" alt="mypcrig.com"></a> | [mypcrig.com](https://mypcrig.com/no-such-page/) | BUILD | 作者のサイト |
 
 自分のサイトに置いたら、この表に1行足すPRか、issueで教えてください。
 
