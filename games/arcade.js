@@ -1,5 +1,5 @@
 /*! 404 Games — arcade | MIT | https://github.com/kenimo49/404-games
- * The picker. Renders a menu of all thirteen games and lazy-loads the chosen one
+ * The picker. Renders a menu of all nineteen games and lazy-loads the chosen one
  * from the same directory this script was served from.
  *
  * Usage:
@@ -36,7 +36,13 @@
     { id: '2048', icon: '🔢', label: '2048' },
     { id: 'ruler', icon: '📏', label: 'RULER' },
     { id: 'needle', icon: '🎯', label: 'NEEDLE' },
-    { id: 'eyeball', icon: '👁️', label: 'EYEBALL' }
+    { id: 'eyeball', icon: '👁️', label: 'EYEBALL' },
+    { id: 'mark', icon: '🖍️', label: 'MARK' },
+    { id: 'strike', icon: '✒️', label: 'STRIKE' },
+    { id: 'trim', icon: '✂️', label: 'TRIM' },
+    { id: 'stamp', icon: '💮', label: 'STAMP' },
+    { id: 'plane', icon: '✈️', label: 'PLANE' },
+    { id: 'stack', icon: '🗂️', label: 'STACK' }
   ];
 
   var script = document.currentScript;
