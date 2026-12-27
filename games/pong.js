@@ -269,11 +269,21 @@
       if (st !== 'run' || (e.pointerType === 'mouse' && e.buttons === 0 && e.movementX === 0 && e.movementY === 0)) return;
       pY = Math.max(PH / 2, Math.min(H - PH / 2, pointerY(e)));
     }
+    var held = new Set();
+    function updateDirection(e, arrow, letter) {
+      if (e.code === arrow || e.code === letter) {
+        e.preventDefault();
+        if (e.type === 'keydown') held.add(e.code);
+        else held.delete(e.code);
+      }
+      return held.has(arrow) || held.has(letter);
+    }
+    function clearKeys() { held.clear(); keyUp = keyDown = false; }
     function onKey(e) {
       if (document.activeElement !== canvas) return;
-      if (e.code === 'ArrowUp' || e.code === 'KeyW') { keyUp = e.type === 'keydown'; e.preventDefault(); }
-      else if (e.code === 'ArrowDown' || e.code === 'KeyS') { keyDown = e.type === 'keydown'; e.preventDefault(); }
-      else if (e.type === 'keydown' && (e.code === 'Space' || e.code === 'Enter')) {
+      keyUp = updateDirection(e, 'ArrowUp', 'KeyW');
+      keyDown = updateDirection(e, 'ArrowDown', 'KeyS');
+      if (e.type === 'keydown' && (e.code === 'Space' || e.code === 'Enter')) {
         e.preventDefault();
         if (st === 'idle' || (st === 'over' && performance.now() - overAt > 400)) start();
       }
@@ -282,7 +292,8 @@
     canvas.addEventListener('pointermove', onPointerMove);
     document.addEventListener('keydown', onKey);
     document.addEventListener('keyup', onKey);
-    canvas.addEventListener('blur', function () { keyUp = keyDown = false; }); // held keys must not survive focus loss
+    canvas.addEventListener('blur', clearKeys);
+    window.addEventListener('blur', clearKeys);
     raf = requestAnimationFrame(loop);
 
     var ro = null;
@@ -303,6 +314,8 @@
         cancelAnimationFrame(raf);
         document.removeEventListener('keydown', onKey);
         document.removeEventListener('keyup', onKey);
+        canvas.removeEventListener('blur', clearKeys);
+        window.removeEventListener('blur', clearKeys);
         if (ro) ro.disconnect();
         if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
       }

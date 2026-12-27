@@ -368,12 +368,22 @@
       aimX = p[0]; aimY = p[1];
     }
     function onPointerUp() { steering = false; }
+    var held = new Set();
+    function updateDirection(e, arrow, letter) {
+      if (e.code === arrow || e.code === letter) {
+        e.preventDefault();
+        if (e.type === 'keydown') held.add(e.code);
+        else held.delete(e.code);
+      }
+      return held.has(arrow) || held.has(letter);
+    }
+    function clearKeys() { held.clear(); keyL = keyR = keyUp = false; }
     function onKey(e) {
       if (document.activeElement !== canvas) return;
-      if (e.code === 'ArrowLeft' || e.code === 'KeyA') { keyL = e.type === 'keydown'; e.preventDefault(); }
-      else if (e.code === 'ArrowRight' || e.code === 'KeyD') { keyR = e.type === 'keydown'; e.preventDefault(); }
-      else if (e.code === 'ArrowUp' || e.code === 'KeyW') { keyUp = e.type === 'keydown'; e.preventDefault(); }
-      else if (e.type === 'keydown' && (e.code === 'Space' || e.code === 'Enter')) {
+      keyL = updateDirection(e, 'ArrowLeft', 'KeyA');
+      keyR = updateDirection(e, 'ArrowRight', 'KeyD');
+      keyUp = updateDirection(e, 'ArrowUp', 'KeyW');
+      if (e.type === 'keydown' && (e.code === 'Space' || e.code === 'Enter')) {
         e.preventDefault();
         if (st === 'idle') start();
         else if (st === 'run') fire();
@@ -386,7 +396,8 @@
     canvas.addEventListener('pointercancel', onPointerUp);
     document.addEventListener('keydown', onKey);
     document.addEventListener('keyup', onKey);
-    canvas.addEventListener('blur', function () { keyL = keyR = keyUp = false; }); // held keys must not survive focus loss
+    canvas.addEventListener('blur', clearKeys);
+    window.addEventListener('blur', clearKeys);
     raf = requestAnimationFrame(loop);
 
     var ro = null;
@@ -407,6 +418,8 @@
         cancelAnimationFrame(raf);
         document.removeEventListener('keydown', onKey);
         document.removeEventListener('keyup', onKey);
+        canvas.removeEventListener('blur', clearKeys);
+        window.removeEventListener('blur', clearKeys);
         if (ro) ro.disconnect();
         if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
       }
